@@ -49,5 +49,5 @@ export const nuclearConnections = project({
   deliverables: undefined,
   role: 'Co-Developer',
   collaborators: [collaborator('David Molloy')],
-  links: [link('Website', 'https://nuclearconnections.com')],
+  links: [link('Website', 'https://nuclearconnections.alecmolloy.com')],
 })
